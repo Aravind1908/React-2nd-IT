@@ -1,0 +1,136 @@
+Tailwind css
+==============
+
+1. Layout & Display :
+
+container
+block
+inline
+inline-block
+flex
+inline-flex
+grid
+hidden
+
+2. Flexbox :
+
+flex-row
+flex-col
+justify-start
+justify-center
+justify-between
+items-start
+items-center
+items-end
+gap-2
+gap-4
+
+3. Spacing (Padding & Margin) :
+
+p-1
+p-2
+p-4
+px-4
+py-2
+
+m-1
+m-2
+m-4
+mx-auto
+mt-4
+mb-2
+
+4. Width & Height :
+
+w-full
+w-1/2
+w-64
+h-full
+h-screen
+min-h-screen
+
+5. Background Colors :
+
+bg-white
+bg-black
+bg-gray-100
+bg-blue-500
+bg-red-500
+bg-green-500
+
+6. Text & Font :
+
+text-left
+text-center
+text-right
+
+text-sm
+text-base
+text-lg
+text-xl
+text-2xl
+
+font-light
+font-normal
+font-bold
+
+text-black
+text-white
+text-gray-600
+text-blue-500
+
+7. Border & Radius :
+
+border
+border-2
+border-gray-300
+
+rounded
+rounded-md
+rounded-lg
+rounded-full
+
+8. Shadow & Effects :
+
+shadow
+shadow-md
+shadow-lg
+
+opacity-50
+opacity-75
+
+9. Hover & Focus :
+
+hover:bg-blue-600
+hover:text-white
+hover:shadow-lg
+
+focus:outline-none
+focus:ring-2
+focus:ring-blue-500
+
+10. Position :
+
+relative
+absolute
+fixed
+sticky
+
+top-0
+bottom-0
+left-0
+right-0
+
+11. Responsive Prefixes :
+
+sm:bg-red-500
+md:bg-blue-500
+lg:bg-green-500
+xl:bg-purple-500
+
+12. Transition & Animation :
+
+transition
+transition-all
+duration-300
+ease-in-out
